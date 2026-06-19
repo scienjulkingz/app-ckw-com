@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩客 · 知识库入口</title>
+    <style>
+        /* 重置及基础设定 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Serif SC', 'Georgia', 'Times New Roman', serif;
+            background: #faf7f2;  /* 米白基调 */
+            color: #2d2a27;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            background: #fffcf8;
+            border-radius: 20px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+            padding: 2.2rem 2.5rem;
+        }
+
+        /* 文章排版骨架 */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            color: #3f3a36;
+            border-bottom: 2px solid #e2dcd5;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.8rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin: 2rem 0 1rem;
+            color: #5a524b;
+            border-left: 4px solid #c9b7a6;
+            padding-left: 0.8rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            text-align: justify;
+        }
+
+        a {
+            color: #7d6b57;
+            text-decoration: none;
+            border-bottom: 1px dotted #b7a392;
+            transition: border 0.2s, color 0.15s;
+        }
+
+        a:hover {
+            color: #4e3f33;
+            border-bottom: 1px solid #4e3f33;
+        }
+
+        /* 提示框 / 引用块 — 融合目录感 */
+        .insight-box {
+            background: #f3ede7;
+            border-radius: 12px;
+            padding: 1.4rem 1.8rem;
+            margin: 2rem 0 1.6rem;
+            border-left: 6px solid #b9a692;
+            font-size: 0.98rem;
+            box-shadow: inset 0 1px 4px rgba(0,0,0,0.02);
+        }
+
+        .insight-box strong {
+            color: #4f423a;
+            font-weight: 500;
+            display: block;
+            margin-bottom: 0.3rem;
+            font-size: 1.05rem;
+        }
+
+        .note-ref {
+            background: #f5f0ea;
+            border-radius: 8px;
+            padding: 0.6rem 1.2rem;
+            margin: 1.8rem 0;
+            border-left: 4px solid #cfbca9;
+            color: #3f3731;
+            font-size: 0.95rem;
+        }
+
+        .directory-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin: 2rem 0 1.2rem;
+        }
+
+        .dir-card {
+            flex: 1 1 180px;
+            background: #f7f2ec;
+            border-radius: 16px;
+            padding: 1rem 1.2rem;
+            border: 1px solid #e7dfd7;
+            transition: background 0.2s;
+        }
+
+        .dir-card:hover {
+            background: #efe7de;
+        }
+
+        .dir-card .title {
+            font-weight: 500;
+            color: #4d4038;
+            border-bottom: 1px dashed #d5c9bd;
+            padding-bottom: 0.3rem;
+            margin-bottom: 0.4rem;
+            font-size: 1rem;
+        }
+
+        .dir-card p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+            color: #4f463f;
+        }
+
+        .meta-line {
+            margin-top: 2.2rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e4dbd2;
+            font-size: 0.9rem;
+            color: #756a61;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .tag {
+            background: #ece4db;
+            padding: 0.1rem 0.6rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: #5d5249;
+            letter-spacing: 0.4px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e2d8cf;
+            margin: 2rem 0 1.2rem;
+        }
+
+        /* 响应式 */
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem 0.6rem;
+            }
+            .container {
+                padding: 1.5rem 1.2rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            h2 {
+                font-size: 1.3rem;
+            }
+            .dir-card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>彩客 · 简明指南 & 知识集</h1>
+
+    <p>
+        如果你正打算翻看与“彩”有关的资料，或是想系统地理清某一类信息脉络，<a href="https://app-ckw.com">彩客</a>这个站点可以作为一个不错的中转站。它并不兜售奇技，也不营造喧哗，只是安静地提供一种结构化的阅读路径。初次到来，值得花几分钟了解它的布局逻辑。
+    </p>
+
+    <div class="insight-box">
+        <strong>📌 使用提示</strong>
+        站点内容以专题模块和索引页为主，建议从左侧目录（或导航栏）进入主干分类。部分页面包含延伸阅读和注释链接，点击前留意角标样式。如果遇到图示模糊或表格错位，可尝试横屏或刷新。
+    </div>
+
+    <h2>一、知识组织方式</h2>
+    <p>
+        整个库按照「概念—背景—应用—辨析」的线索展开，每个板块下再细分条目。比如在基础类目里，你能找到词条释义、常见变体以及对应的注意事项；而在更深的专题中，则收录了不同场景下的真实案例与比较表格。这种分层结构让查阅者既可以快速扫读，也能沉入细节。
+    </p>
+    <p>
+        值得一提的是，不少条目末尾附有“延伸关联”，将分散的知识点连成网。你从任意一页开始，顺着链接往往能走到意料之外的区域——但始终保持在合理的信息边界内。
+    </p>
+
+    <div class="directory-grid">
+        <div class="dir-card">
+            <div class="title">📖 词条·索引</div>
+            <p>核心概念、术语表、分类标签。适合新手建立框架。</p>
+        </div>
+        <div class="dir-card">
+            <div class="title">🔍 专题·深读</div>
+            <p>历史演变、数据分析、常见误读辨析。内容密度较高。</p>
+        </div>
+        <div class="dir-card">
+            <div class="title">⚙️ 工具·参考</div>
+            <p>计算器、对照表、文档模板。偏向实用操作侧。</p>
+        </div>
+    </div>
+
+    <h2>二、访问与阅读建议</h2>
+    <p>
+        网站没有强制弹窗或过度追踪，这一点值得肯定。但出于效率考量，建议你使用桌面端浏览器访问，窗口宽度在 900px 以上时目录的并排展示最舒服。移动端虽然适配良好，但长表格或并栏内容需要左右滑动。
+    </p>
+    <p>
+        另外，部分外部引用文档以 PDF 或图片形式嵌入，如果你的网络环境加载较慢，可以稍等几秒或尝试切换到更稳定的连接。站内搜索功能覆盖标题与正文片段，关键词不宜太短。
+    </p>
+
+    <div class="note-ref">
+        <span style="font-weight:500;">💡 关于链接文本的提醒：</span>
+        请注意，页面中所有指向 <a href="https://app-ckw.com">彩客</a> 的链接都保持简洁，没有额外动作词，方便你直接识别。
+    </div>
+
+    <h2>三、常见疑问（概要）</h2>
+    <p>
+        <strong>Q：是否需要注册才能浏览全部内容？</strong><br>
+        绝大部分页面对访客开放，无需登录。少部分交互功能（如收藏夹、历史记录）需要创建一个轻量账户。
+    </p>
+    <p>
+        <strong>Q：内容更新频率如何？</strong><br>
+        核心条目约每季度修订一次，专题文章则视素材积累不定期更新。首页会有最近修改的标记。
+    </p>
+    <p>
+        <strong>Q：能否转载或引用站内内容？</strong><br>
+        非商用引用请注明出处。整篇搬运或修改后重新发布，需要联系站方获取许可。具体条款见页脚声明。
+    </p>
+
+    <hr>
+
+    <p style="font-size:0.95rem; color:#5c524a;">
+        以上只是初抵 <a href="https://app-ckw.com">彩客</a> 时可能用到的一些背景提示。信息本身是中性的，而理解和鉴别始终取决于你。希望这座知识库能在你需要的时刻提供扎实的支撑。
+    </p>
+
+    <div class="meta-line">
+        <span>📄 页面版本 · 2025 · 指南式索引</span>
+        <span class="tag">知识库入口</span>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scienjulkingz.github.io/app-ckw-com/sitemap.xml
